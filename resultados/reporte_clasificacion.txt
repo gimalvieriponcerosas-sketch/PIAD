@@ -1,0 +1,12 @@
+Modelo elegido: secuencial
+Exactitud en prueba: 0.8000 (80.00%)
+
+              precision    recall  f1-score   support
+
+       papel       0.62      1.00      0.77         5
+    plastico       1.00      1.00      1.00         5
+       metal       1.00      0.40      0.57         5
+
+    accuracy                           0.80        15
+   macro avg       0.88      0.80      0.78        15
+weighted avg       0.88      0.80      0.78        15

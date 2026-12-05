@@ -1,0 +1,4 @@
+.venv/
+.venv-conversion/
+__pycache__/
+*.py[cod]

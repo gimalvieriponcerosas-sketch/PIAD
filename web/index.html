@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clasificador de reciclaje</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@3.21.0/dist/tf.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main class="card">
+    <h1>Clasificador de reciclaje</h1>
+    <p>Selecciona una foto de papel, plástico o metal.</p>
+    <label for="archivo">Imagen para clasificar</label>
+    <input id="archivo" type="file" accept="image/*" disabled>
+    <div class="preview"><img id="vista" alt="Vista previa de la imagen seleccionada" hidden></div>
+    <p id="estado" role="status">Cargando el modelo…</p>
+    <section id="resultado" aria-live="polite"></section>
+  </main>
+</body>
+</html>

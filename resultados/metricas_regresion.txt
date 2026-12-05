@@ -1,0 +1,6 @@
+MSE: 0.0545
+RMSE: 0.2335 g
+R²: 0.9890
+Pendiente: 5.0029 g/hoja
+Intercepto: -0.0127 g
+Mediciones: 20; entrenamiento: 15; prueba: 5
